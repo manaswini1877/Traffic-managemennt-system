@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  background: radial-gradient(1200px 600px at 20% -10%, rgba(34, 197, 94, 0.08), transparent),
+    radial-gradient(900px 500px at 100% 0%, rgba(239, 68, 68, 0.06), transparent),
+    #0a0e13;
+}
